@@ -1,4 +1,4 @@
-## Supporte Message Classification 
+## Support Message Classification 
 
 ## Goal 
 Compare two prompt versions for classifying customer support messages.
