@@ -15,6 +15,7 @@ Compare two prompt versions for classifying customer support messages.
 - test-cases.md: Input messages and expected classifications.
 - results.md: Actual responses and evaluation.
 - study-notes.md: Learning notes and references.
+- evaluation-cases.md: Evaluation messages and expected classifications, kept separate from prompt development.
 
 ## Method 
 1. Define the expected classification before testing.

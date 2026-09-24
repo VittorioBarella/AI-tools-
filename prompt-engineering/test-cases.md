@@ -46,6 +46,3 @@ Expected category: Usage question
 Message: It doesn't work.
 Expected category: Insufficient information
 
-## Evaluation Cases 
-TODO: Add 10 new messages and their expected classifications.
-Keep these cases separate from prompt development.
